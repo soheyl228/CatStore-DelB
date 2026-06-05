@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kundvagn - Mewgenics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body class="cart">
+    <header>
+        <nav>
+            <a href="index.html">Hem</a>
+            <a href="cats.html">Katter</a>
+            <a href="services.html">Tjänster</a>
+            <a href="contact.html">Kontakt</a>
+            <a href="cart.html">Kundvagn (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cart-section">
+            <h1>Din Kundvagn</h1>
+            <div id="cart-list" role="list"></div>
+            <form id="order-form" class="order-form">
+                <h2>Beställningsinformation</h2>
+                <label for="name">Namn:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">E-post:</label>
+                <input type="email" id="email" required>
+
+                <label for="address">Leveransadress:</label>
+                <textarea id="address" required></textarea>
+
+                <button type="submit">Skicka order</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
